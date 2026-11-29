@@ -1,6 +1,5 @@
 // GitHub DeskNav
 
-
 // Prevent duplicate navigation bar
 if (!document.getElementById("desk-nav")) {
 
@@ -92,7 +91,6 @@ if (!document.getElementById("desk-nav")) {
         );
 
     }
-
     // Save current page
     saveCurrentPage();
 
