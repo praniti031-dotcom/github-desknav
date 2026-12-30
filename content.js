@@ -1,4 +1,3 @@
-// GitHub DeskNav
 
 // Prevent duplicate navigation bar
 if (!document.getElementById("desk-nav")) {
